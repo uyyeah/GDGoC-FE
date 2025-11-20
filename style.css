@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("https://pbs.twimg.com/media/EuQQfHZU4AAJd4W?format=jpg&name=4096x4096");
+  background-size: cover;
+  background-position: center 69%;
+  background-repeat: no-repeat;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.container {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 25px 25px;
+  border-radius: 20px;
+  width: 260px;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+h2 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #4a3d38;
+}
+
+#counter {
+  font-size: 34px;
+  margin-bottom: 22px;
+  transition: 0.3s;
+  color: #3b2f2a;
+}
+
+.glow {
+  text-shadow: 0 0 10px #ffb7ef, 0 0 20px #ffd9f6;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  width: 70px;
+  height: 60px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 18px;
+  background: #f4ede4;
+  color: #473a35;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #fbf8f3;
+}
+
+#SakuraMunculBang {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 260px;
+  display: none;
+  z-index: 999;
+}
+
+#SakuraMunculBang img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px black;
+}
